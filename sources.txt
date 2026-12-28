@@ -1,0 +1,38 @@
+# =============================================================================
+# HUTAN v31 — منابع اختصاصی قابل‌توسعه (sources.txt)
+# پیشوندهای مجاز:
+#   IRAN:  منابع بهینه‌شده برای اپراتورهای ایران (همراه اول / ایرانسل / رایتل)
+#   US:    منابع اختصاصی آمریکا برای حالت هوش مصنوعی (AI)
+#   GAME:  منابع کم‌پینگ اروپا برای حالت گیمینگ
+#   TG:    کانال‌های تلگرام (بدون @)
+#   https://...  منابع عمومی پرسرعت
+# =============================================================================
+
+# --- ایران (MCI / Irancell / Rightel) ---
+IRAN:https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/iran_top100_checked.txt
+IRAN:https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/mci_top100.txt
+IRAN:https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/irancell_top100.txt
+IRAN:https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/iran/configs.txt
+
+# --- آمریکا (حالت هوش مصنوعی) ---
+US:https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Country/US.txt
+US:https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/United_States.txt
+US:https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_country/US.txt
+
+# --- اروپا (گیمینگ کم‌پینگ) ---
+GAME:https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Country/DE.txt
+GAME:https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Country/NL.txt
+GAME:https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Country/FI.txt
+GAME:https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/configs.txt
+
+# --- عمومی پرتکرار ---
+https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt
+https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt
+https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/vless.txt
+https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/trojan.txt
+
+# --- کانال‌های تلگرام ---
+TG:irmartin
+TG:v2ray_free_conf
+TG:VlessConfig
+TG:Reality_V2ray
