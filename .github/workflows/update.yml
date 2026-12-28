@@ -1,0 +1,35 @@
+name: Update VPN feed + AI-Curated Sources + 2000 Backup + FastLane (HUTAN v31)
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: feed
+  cancel-in-progress: true
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch, Sync AI Sources, GeoIP-Verify, Build 2000 Backup + FastLane & Sign Feed
+        run: python3 update.py
+        env:
+          FEED_KEY: ${{ secrets.FEED_KEY }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          WORKER_URL: ${{ secrets.WORKER_URL }}
+      - name: Commit feed, state & auto-discovered sources and purge CDNs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          touch discovered_sources.json freshness_state.json
+          git add data.json freshness_state.json discovered_sources.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Fresh AI-curated protocol-balanced configs + 2000 backup + fast_lane (v31)"
+            git pull --rebase --autostash -X ours || true
+            git push || (git pull --rebase --autostash -X ours && git push)
+            curl -fsS "https://purge.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/data.json" || true
+            curl -fsS "https://testingcf.jsdelivr.net/gh/${{ github.repository }}@${{ github.ref_name }}/data.json" >/dev/null || true
+          fi
