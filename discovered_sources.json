@@ -1,36 +1,36 @@
 {
-  "last_scan": 1798696769,
-  "scan_cycle": 10,
+  "last_scan": 1798726641,
+  "scan_cycle": 11,
   "urls": {
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS+All_RUS.txt": {
       "repo": "igareck/vpn-configs-for-russia",
-      "found": 190,
+      "found": 128,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 96.4
     },
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS_WEAK_DPI_RUS.txt": {
       "repo": "igareck/vpn-configs-for-russia",
-      "found": 16,
+      "found": 11,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 70.0
     },
     "https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha-All-Type.txt": {
       "repo": "mirrorrepomagic/free-v2ray-public-list",
-      "found": 16427,
+      "found": 16354,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 70.0
     },
     "https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha.txt": {
       "repo": "mirrorrepomagic/free-v2ray-public-list",
-      "found": 166,
+      "found": 160,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 75.4
     },
@@ -38,15 +38,15 @@
       "repo": "Andrejewild/hiddify-singbox-configs-ru",
       "found": 20,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 96.2
+      "score": 97.5
     },
     "https://raw.githubusercontent.com/Andrejewild/hiddify-singbox-configs-ru/main/sub.txt": {
       "repo": "Andrejewild/hiddify-singbox-configs-ru",
       "found": 20,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 67.5
     },
@@ -54,7 +54,7 @@
       "repo": "Andrejewild/happ-v2rayng-configs",
       "found": 20,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 67.5
     },
@@ -62,7 +62,7 @@
       "repo": "Andrejewild/happ-v2rayng-configs",
       "found": 20,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 67.5
     },
@@ -70,39 +70,39 @@
       "repo": "farshid78/Free-v2ray-Configs",
       "found": 100,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 67.5
     },
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt": {
       "repo": "aviamastersgh/vpn-free-russia",
-      "found": 11408,
+      "found": 8750,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 96.6
+      "score": 97.8
     },
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/ru_configs.txt": {
       "repo": "aviamastersgh/vpn-free-russia",
-      "found": 3302,
+      "found": 245,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 50.8
     },
     "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt": {
       "repo": "SoliSpirit/SolVPN",
-      "found": 310,
+      "found": 329,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 80.4
+      "score": 72.9
     },
     "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Protocols/shadowsocks.txt": {
       "repo": "SoliSpirit/SolVPN",
-      "found": 171,
+      "found": 172,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 39.5
     },
@@ -110,7 +110,7 @@
       "repo": "amirkma/proxykma",
       "found": 300,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 70.0
     },
@@ -118,7 +118,7 @@
       "repo": "penij/v2ray",
       "found": 30,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 53.3
     },
@@ -126,231 +126,231 @@
       "repo": "penij/v2ray",
       "found": 100,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 83.0
+      "score": 79.7
     },
     "https://raw.githubusercontent.com/hamedmoradi70701-dotcom/Free-v2ray-Configs/main/top100.txt": {
       "repo": "hamedmoradi70701-dotcom/Free-v2ray-Configs",
       "found": 100,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 70.0
+      "score": 67.5
     },
     "https://raw.githubusercontent.com/hamedmoradi70701-dotcom/Free-v2ray-Configs/main/subs/golden.txt": {
       "repo": "hamedmoradi70701-dotcom/Free-v2ray-Configs",
       "found": 50,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 70.0
     },
     "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/all.txt": {
       "repo": "happ-tmn/happ-tmn-subscriptions",
-      "found": 13244,
+      "found": 13225,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 75.5
+      "score": 75.4
     },
     "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/grpc.txt": {
       "repo": "happ-tmn/happ-tmn-subscriptions",
-      "found": 525,
+      "found": 505,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 97.9
+      "score": 98.6
     },
     "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted-By_Protocol/ss.txt": {
       "repo": "AriyanMLZM/github-v2ray-configs",
-      "found": 2210,
+      "found": 2244,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 8.5
+      "score": 21.3
     },
     "https://raw.githubusercontent.com/SeyedZellollahi/V2ray-Collector/main/all_configs.txt": {
       "repo": "SeyedZellollahi/V2ray-Collector",
-      "found": 8709,
+      "found": 8584,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 78.9
     },
     "https://raw.githubusercontent.com/SeyedZellollahi/V2ray-Collector/main/configs.json": {
       "repo": "SeyedZellollahi/V2ray-Collector",
-      "found": 6795,
+      "found": 6754,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 67.5
     },
     "https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_servers.txt": {
       "repo": "Mehinator/Derafsh",
-      "found": 500,
+      "found": 499,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 67.1
     },
     "https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_sub.txt": {
       "repo": "Mehinator/Derafsh",
-      "found": 500,
+      "found": 499,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 97.5
+      "score": 97.0
     },
     "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub.txt": {
       "repo": "ProblemTheCode/SylphNet-public",
-      "found": 839,
+      "found": 1976,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 86.3
+      "score": 91.1
     },
     "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub_plain.txt": {
       "repo": "ProblemTheCode/SylphNet-public",
-      "found": 839,
+      "found": 1976,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 67.5
     },
     "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/Z.txt": {
       "repo": "cbusifabcap/daily_free_vpn",
-      "found": 4453,
+      "found": 3729,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 91.1
     },
     "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/sub/sub.yml": {
       "repo": "cbusifabcap/daily_free_vpn",
-      "found": 4453,
+      "found": 3729,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 70.0
     },
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt": {
       "repo": "Leechuihui/FreeHarbor",
-      "found": 40,
+      "found": 36,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 96.2
     },
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt": {
       "repo": "Leechuihui/FreeHarbor",
-      "found": 40,
+      "found": 36,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 67.5
     },
     "https://raw.githubusercontent.com/Egor09390/v2ray-all-authors-sub/main/all_16_direct.txt": {
       "repo": "Egor09390/v2ray-all-authors-sub",
-      "found": 10569,
+      "found": 10785,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 96.0
     },
     "https://raw.githubusercontent.com/Egor09390/v2ray-all-authors-sub/main/all_configs.txt": {
       "repo": "Egor09390/v2ray-all-authors-sub",
-      "found": 10569,
+      "found": 10785,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 67.5
     },
     "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/Tested.txt": {
       "repo": "MohammadBahemmat/V2ray-Collector",
-      "found": 23,
+      "found": 30,
       "added_at": 1798538412,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 63.1
+      "score": 70.8
     },
     "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt": {
       "repo": "MohammadBahemmat/V2ray-Collector",
-      "found": 967,
+      "found": 992,
       "added_at": 1798538412,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 51.5
+      "score": 47.6
     },
     "https://raw.githubusercontent.com/haiwanai/free-nodes/main/sub.txt": {
       "repo": "haiwanai/free-nodes",
-      "found": 135,
+      "found": 110,
       "added_at": 1798538412,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 70.0
     },
     "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/shadowsocks.txt": {
       "repo": "F0rc3Run/F0rc3Run",
-      "found": 668,
+      "found": 664,
       "added_at": 1798538412,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 96.2
+      "score": 97.5
     },
     "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/vmess.txt": {
       "repo": "F0rc3Run/F0rc3Run",
-      "found": 371,
+      "found": 253,
       "added_at": 1798538412,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 78.9
     },
     "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/keys.txt": {
       "repo": "grisha-seleznev/free-vless-keys-russia",
-      "found": 267,
+      "found": 20,
       "added_at": 1798538412,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 97.5
+      "score": 96.4
     },
     "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/polymarket.txt": {
       "repo": "grisha-seleznev/free-vless-keys-russia",
-      "found": 44,
+      "found": 47,
       "added_at": 1798538412,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 70.0
+      "score": 65.5
     },
     "https://raw.githubusercontent.com/NamiraNet/V2Configs/main/results.txt": {
       "repo": "NamiraNet/V2Configs",
       "found": 30,
       "added_at": 1798585571,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 90.0
+      "score": 88.2
     },
     "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt": {
       "repo": "AmirVoid12/Free-Configs",
-      "found": 591,
+      "found": 525,
       "added_at": 1798585571,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 91.1
+      "score": 94.2
     },
     "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt": {
       "repo": "AmirVoid12/Free-Configs",
-      "found": 591,
+      "found": 525,
       "added_at": 1798585571,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 67.5
     },
     "https://gitlab.com/Goose959/v2ray-subs/-/raw/main/sub.txt": {
       "repo": "gitlab:Goose959/v2ray-subs",
-      "found": 23,
+      "found": 11,
       "added_at": 1798585571,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 86.9
     },
@@ -358,55 +358,55 @@
       "repo": "ripaojiedian/freenode",
       "found": 22,
       "added_at": 1798601344,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 89.9
+      "score": 90.1
     },
     "https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all.txt": {
       "repo": "rzashakeri/v2ray-configs",
-      "found": 130,
+      "found": 138,
       "added_at": 1798629043,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 63.1
+      "score": 65.5
     },
     "https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all_base64.txt": {
       "repo": "rzashakeri/v2ray-configs",
-      "found": 130,
+      "found": 138,
       "added_at": 1798629043,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 63.0
     },
     "https://raw.githubusercontent.com/lorenzazy7kenyon/free-vpn-subscriptions/main/output/v2ray-base64.txt": {
       "repo": "lorenzazy7kenyon/free-vpn-subscriptions",
-      "found": 597,
+      "found": 546,
       "added_at": 1798629043,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 86.3
+      "score": 91.1
     },
     "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt": {
       "repo": "Alirewa/V2ray-Configs",
       "found": 2000,
       "added_at": 1798629043,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 61.5
+      "score": 62.8
     },
     "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub1.txt": {
       "repo": "Alirewa/V2ray-Configs",
       "found": 100,
       "added_at": 1798629043,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 66.2
+      "score": 67.2
     },
     "https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/All-Configs": {
       "repo": "CAA-Family/CAA_V2ray",
       "found": 3403,
       "added_at": 1798629043,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 67.5
     },
@@ -414,31 +414,31 @@
       "repo": "CAA-Family/CAA_V2ray",
       "found": 3403,
       "added_at": 1798629043,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 67.5
     },
     "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Config_jo.txt": {
       "repo": "R3ZARAHIMI/tg-v2ray-configs-every2h",
-      "found": 207,
+      "found": 183,
       "added_at": 1798655505,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 52.6
+      "score": 53.7
     },
     "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Config_jo_Light.txt": {
       "repo": "R3ZARAHIMI/tg-v2ray-configs-every2h",
-      "found": 34,
+      "found": 85,
       "added_at": 1798655505,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 63.2
+      "score": 73.2
     },
     "https://raw.githubusercontent.com/q31r/Qode-free-v2ray-proxy/main/irancell.txt": {
       "repo": "q31r/Qode-free-v2ray-proxy",
       "found": 200,
       "added_at": 1798675172,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 70.0
     },
@@ -446,31 +446,31 @@
       "repo": "q31r/Qode-free-v2ray-proxy",
       "found": 116,
       "added_at": 1798675172,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 64.5
+      "score": 76.9
     },
     "https://raw.githubusercontent.com/ssbaxys/v2ray-configs/main/geo-configs.txt": {
       "repo": "ssbaxys/v2ray-configs",
-      "found": 125,
+      "found": 142,
       "added_at": 1798675172,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 67.5
+      "score": 78.9
     },
     "https://raw.githubusercontent.com/such757/freeip/main/output/residential.txt": {
       "repo": "such757/freeip",
-      "found": 90,
+      "found": 86,
       "added_at": 1798675172,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 70.0
     },
     "https://raw.githubusercontent.com/such757/freeip/main/output/v2ray.txt": {
       "repo": "such757/freeip",
-      "found": 2823,
+      "found": 2726,
       "added_at": 1798675172,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 70.0
     },
@@ -478,154 +478,158 @@
       "repo": "3inker/v2ray-subscription",
       "found": 678,
       "added_at": 1798696769,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 70.0
+      "score": 67.5
     },
     "https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_ru.txt": {
       "repo": "3inker/v2ray-subscription",
       "found": 16,
       "added_at": 1798696769,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
-      "score": 70.0
+      "score": 64.4
     }
   },
   "channels": {
     "V2RayRootFree": {
       "found": 20,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 60.0
     },
     "V2RootConfigPilot": {
       "found": 20,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 60.0
     },
     "Farah_VPN": {
       "found": 200,
       "added_at": 1798487485,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 60.0
     },
     "meliproxyy": {
-      "found": 236,
+      "found": 238,
       "added_at": 1798511896,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 60.0
     },
     "meli_proxyy1": {
       "found": 108,
       "added_at": 1798538412,
-      "last_ok": 1798696769,
+      "last_ok": 1798726641,
       "fails": 0,
       "score": 60.0
     }
   },
   "source_scores": {
-    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/iran/configs.txt": 98.2,
-    "https://raw.githubusercontent.com/Bllare/V2ray-Configs/main/Irancell": 61.0,
-    "https://raw.githubusercontent.com/Bllare/V2ray-Configs/main/MCI": 1.2,
-    "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt": 99.4,
-    "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_2.txt": 99.4,
-    "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_3.txt": 99.4,
-    "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt": 99.4,
-    "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_2.txt": 95.3,
-    "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_3.txt": 99.2,
-    "https://raw.githubusercontent.com/mehrdadmb2/V2ray_Sub/main/Irancell.txt": 90.5,
-    "https://raw.githubusercontent.com/mehrdadmb2/V2ray_Sub/main/Mci.txt": 99.4,
-    "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/iran.txt": 99.4,
-    "https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/all_valid_proxies.txt": 87.8,
-    "https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/mci_top100.txt": 83.8,
-    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/configs.txt": 94.4,
-    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/secure/configs.txt": 99.1,
-    "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/sub.txt": 97.5,
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/iran/configs.txt": 98.5,
+    "https://raw.githubusercontent.com/Bllare/V2ray-Configs/main/Irancell": 56.3,
+    "https://raw.githubusercontent.com/Bllare/V2ray-Configs/main/MCI": 0.8,
+    "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt": 99.6,
+    "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_2.txt": 99.6,
+    "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_3.txt": 99.6,
+    "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt": 99.6,
+    "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_2.txt": 93.9,
+    "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_3.txt": 99.5,
+    "https://raw.githubusercontent.com/mehrdadmb2/V2ray_Sub/main/Irancell.txt": 91.3,
+    "https://raw.githubusercontent.com/mehrdadmb2/V2ray_Sub/main/Mci.txt": 99.6,
+    "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/iran.txt": 99.6,
+    "https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/all_valid_proxies.txt": 89.4,
+    "https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output_iran/mci_top100.txt": 83.7,
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/fast/configs.txt": 96.4,
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/secure/configs.txt": 99.4,
+    "https://raw.githubusercontent.com/ALIILAPRO/v2rayNG-Config/main/sub.txt": 97.9,
     "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/top100.txt": 97.8,
-    "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt": 98.7,
-    "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt": 63.8,
+    "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt": 99.2,
+    "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/super-sub.txt": 62.0,
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt": 90.2,
-    "https://raw.githubusercontent.com/Bllare/V2ray-Configs/main/Mobinet": 45.0,
-    "https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub1.txt": 98.8,
-    "https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub2.txt": 97.9,
-    "https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub3.txt": 97.5,
-    "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/tr": 0.7,
-    "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/v2": 28.6,
-    "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless": 99.4,
-    "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt": 94.5,
-    "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub2.txt": 41.1,
+    "https://raw.githubusercontent.com/Bllare/V2ray-Configs/main/Mobinet": 42.9,
+    "https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub1.txt": 99.2,
+    "https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub2.txt": 98.6,
+    "https://raw.githubusercontent.com/Danialsamadi/v2go/main/Sub3.txt": 98.4,
+    "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/tr": 0.5,
+    "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/v2": 23.0,
+    "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless": 99.6,
+    "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub1.txt": 95.4,
+    "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/subs/sub2.txt": 40.3,
     "https://raw.githubusercontent.com/NiREvil/vless/main/sub/SSTime": 61.1,
-    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Finland.txt": 53.4,
-    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Germany.txt": 17.4,
-    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/vless.txt": 66.5,
-    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/trojan.txt": 74.2,
-    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/United_States.txt": 24.4,
-    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/vmess.txt": 22.1,
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 25.5,
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub3.txt": 38.9,
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub6.txt": 54.7,
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub2.txt": 48.0,
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub5.txt": 50.7,
-    "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list_raw.txt": 83.8,
-    "https://raw.githubusercontent.com/freefq/free/master/v2": 53.3,
-    "https://raw.githubusercontent.com/mehrdadmb2/V2ray_Sub/main/Mix.txt": 94.5,
-    "https://raw.githubusercontent.com/ts-sf/fly/main/v2": 15.1,
+    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Finland.txt": 49.7,
+    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/Germany.txt": 11.3,
+    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/vless.txt": 63.6,
+    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/trojan.txt": 73.8,
+    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Countries/United_States.txt": 29.9,
+    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/vmess.txt": 37.5,
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": 29.4,
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub3.txt": 34.3,
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub6.txt": 51.7,
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub2.txt": 43.6,
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub5.txt": 48.5,
+    "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list_raw.txt": 83.1,
+    "https://raw.githubusercontent.com/freefq/free/master/v2": 53.4,
+    "https://raw.githubusercontent.com/mehrdadmb2/V2ray_Sub/main/Mix.txt": 96.1,
+    "https://raw.githubusercontent.com/ts-sf/fly/main/v2": 20.7,
     "https://raw.githubusercontent.com/farshid78/Free-v2ray-Configs/main/top100.txt": 67.5,
-    "https://raw.githubusercontent.com/Andrejewild/hiddify-singbox-configs-ru/main/base64.txt": 96.2,
-    "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt": 80.4,
+    "https://raw.githubusercontent.com/Andrejewild/hiddify-singbox-configs-ru/main/base64.txt": 97.5,
+    "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/all_configs.txt": 72.9,
     "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Protocols/shadowsocks.txt": 39.5,
     "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/ss.txt": 32.5,
-    "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt": 96.6,
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt": 97.8,
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS+All_RUS.txt": 96.4,
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub4.txt": 83.9,
-    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/all.txt": 75.5,
-    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/grpc.txt": 97.9,
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub4.txt": 54.5,
+    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/all.txt": 75.4,
+    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/grpc.txt": 98.6,
     "https://raw.githubusercontent.com/morpheusadam/v2ray-config/main/subs/bundles/mini.txt": 67.5,
     "https://raw.githubusercontent.com/penij/v2ray/main/PenVPN.txt": 53.3,
-    "https://raw.githubusercontent.com/penij/v2ray/main/PenVPNAll.txt": 83.0,
+    "https://raw.githubusercontent.com/penij/v2ray/main/PenVPNAll.txt": 79.7,
     "https://raw.githubusercontent.com/Andrejewild/hiddify-singbox-configs-ru/main/sub.txt": 67.5,
-    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt": 67.5,
-    "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted-By_Protocol/ss.txt": 8.5,
+    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt": 71.1,
+    "https://raw.githubusercontent.com/AriyanMLZM/github-v2ray-configs/main/Splitted-By_Protocol/ss.txt": 21.3,
     "https://raw.githubusercontent.com/Egor09390/v2ray-all-authors-sub/main/all_16_direct.txt": 96.0,
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.base64.txt": 96.2,
     "https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_servers.txt": 67.1,
-    "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub.txt": 86.3,
+    "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub.txt": 91.1,
     "https://raw.githubusercontent.com/SeyedZellollahi/V2ray-Collector/main/all_configs.txt": 78.9,
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/ru_configs.txt": 50.8,
     "https://raw.githubusercontent.com/cbusifabcap/daily_free_vpn/main/Z.txt": 91.1,
     "https://raw.githubusercontent.com/Andrejewild/happ-v2rayng-configs/main/base64.txt": 67.5,
     "https://raw.githubusercontent.com/Egor09390/v2ray-all-authors-sub/main/all_configs.txt": 67.5,
-    "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/shadowsocks.txt": 96.2,
+    "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/shadowsocks.txt": 97.5,
     "https://raw.githubusercontent.com/Leechuihui/FreeHarbor/main/sub/all.txt": 67.5,
-    "https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_sub.txt": 97.5,
-    "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/Tested.txt": 63.1,
-    "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt": 51.5,
-    "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/keys.txt": 97.5,
+    "https://raw.githubusercontent.com/Mehinator/Derafsh/main/derafsh_sub.txt": 97.0,
+    "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/Tested.txt": 70.8,
+    "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/all_servers.txt": 47.6,
+    "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/keys.txt": 96.4,
     "https://raw.githubusercontent.com/Andrejewild/happ-v2rayng-configs/main/sub.txt": 67.5,
     "https://gitlab.com/Goose959/v2ray-subs/-/raw/main/sub.txt": 86.9,
-    "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt": 91.1,
+    "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs.txt": 94.2,
     "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/vmess.txt": 78.9,
     "https://raw.githubusercontent.com/mirrorrepomagic/free-v2ray-public-list/main/V2Ray-Config-By-EbraSha.txt": 75.4,
-    "https://raw.githubusercontent.com/NamiraNet/V2Configs/main/results.txt": 90.0,
+    "https://raw.githubusercontent.com/NamiraNet/V2Configs/main/results.txt": 88.2,
     "https://raw.githubusercontent.com/ProblemTheCode/SylphNet-public/main/sub/sub_plain.txt": 67.5,
     "https://raw.githubusercontent.com/SeyedZellollahi/V2ray-Collector/main/configs.json": 67.5,
     "https://raw.githubusercontent.com/AmirVoid12/Free-Configs/main/configs_base64.txt": 67.5,
-    "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub": 89.9,
-    "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt": 61.5,
-    "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub1.txt": 66.2,
+    "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub": 90.1,
+    "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/config.txt": 62.8,
+    "https://raw.githubusercontent.com/Alirewa/V2ray-Configs/main/sub1.txt": 67.2,
     "https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/All-Configs": 67.5,
-    "https://raw.githubusercontent.com/lorenzazy7kenyon/free-vpn-subscriptions/main/output/v2ray-base64.txt": 86.3,
-    "https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all.txt": 63.1,
+    "https://raw.githubusercontent.com/lorenzazy7kenyon/free-vpn-subscriptions/main/output/v2ray-base64.txt": 91.1,
+    "https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all.txt": 65.5,
     "https://raw.githubusercontent.com/CAA-Family/CAA_V2ray/main/All-Configs-Base64": 67.5,
-    "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Config_jo.txt": 52.6,
-    "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Config_jo_Light.txt": 63.2,
+    "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Config_jo.txt": 53.7,
+    "https://raw.githubusercontent.com/R3ZARAHIMI/tg-v2ray-configs-every2h/main/Config_jo_Light.txt": 73.2,
     "https://raw.githubusercontent.com/rzashakeri/v2ray-configs/main/configs/all_base64.txt": 63.0,
-    "https://raw.githubusercontent.com/q31r/Qode-free-v2ray-proxy/main/mci.txt": 64.5,
-    "https://raw.githubusercontent.com/ssbaxys/v2ray-configs/main/geo-configs.txt": 67.5
+    "https://raw.githubusercontent.com/q31r/Qode-free-v2ray-proxy/main/mci.txt": 76.9,
+    "https://raw.githubusercontent.com/ssbaxys/v2ray-configs/main/geo-configs.txt": 78.9,
+    "https://raw.githubusercontent.com/hamedmoradi70701-dotcom/Free-v2ray-Configs/main/top100.txt": 67.5,
+    "https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_not_ru.txt": 67.5,
+    "https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_ru.txt": 64.4,
+    "https://raw.githubusercontent.com/grisha-seleznev/free-vless-keys-russia/main/polymarket.txt": 65.5
   }
 }
